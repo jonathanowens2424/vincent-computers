@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Vincent Computers</title>
+  </head>
+  <body>
+    <div>
+      <h1>Vincent Computers</h1>
+      <h2>Featured Build</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae
+        nostrum distinctio tempore, molestias id voluptates eos.
+      </p>
+    </div>
+    <img src="./images/pinkComputer.JPG" alt="pinkComputer" />
+    <h2>Recent Builds</h2>
+    <div class="singleComputer fade-in">
+      <img src="images/orangeComputer.JPG" alt="" />
+      <h3>Computer 1</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa suscipit
+        animi, earum maxime temporibus quasi expedita exercitationem saepe
+        ratione vel!
+      </p>
+    </div>
+    <div class="singleComputer fade-in">
+      <img src="images/neonBlueComputer.JPG" alt="" />
+      <h3>Computer 2</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa suscipit
+        animi, earum maxime temporibus quasi expedita exercitationem saepe
+        ratione vel!
+      </p>
+    </div>
+    <div class="singleComputer fade-in">
+      <img src="images/neonBlueComputer.JPG" alt="" />
+      <h3>Computer 2</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa suscipit
+        animi, earum maxime temporibus quasi expedita exercitationem saepe
+        ratione vel!
+      </p>
+    </div>
+    <div class="singleComputer fade-in">
+      <img src="images/neonBlueComputer.JPG" alt="" />
+      <h3>Computer 2</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa suscipit
+        animi, earum maxime temporibus quasi expedita exercitationem saepe
+        ratione vel!
+      </p>
+    </div>
+    <div class="singleComputer fade-in">
+      <img src="images/neonBlueComputer.JPG" alt="" />
+      <h3>Computer 2</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa suscipit
+        animi, earum maxime temporibus quasi expedita exercitationem saepe
+        ratione vel!
+      </p>
+    </div>
+    <div class="singleComputer fade-in">
+      <img src="images/neonBlueComputer.JPG" alt="" />
+      <h3>Computer 2</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa suscipit
+        animi, earum maxime temporibus quasi expedita exercitationem saepe
+        ratione vel!
+      </p>
+    </div>
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 },
+      );
+
+      document
+        .querySelectorAll(".fade-in")
+        .forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
